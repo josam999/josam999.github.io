@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://josam999.github.io/DataForge/sitemap.xml
+Sitemap: https://josam999.github.io/ImageForge/sitemap.xml
+Sitemap: https://josam999.github.io/DownloadForge/sitemap.xml
+Sitemap: https://josam999.github.io/EngForge/sitemap.xml
+Sitemap: https://josam999.github.io/fileforge/sitemap.xml
+Sitemap: https://josam999.github.io/cvforge/sitemap.xml
+Sitemap: https://josam999.github.io/FrenForge/sitemap.xml
+Sitemap: https://josam999.github.io/MailForge/sitemap.xml
+Sitemap: https://josam999.github.io/sitemap.xml
