@@ -31,6 +31,18 @@
 *{box-sizing:border-box}
 body{margin:0;background:#0f1115;color:#e8eaf0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;padding:22px 16px 40px;-webkit-text-size-adjust:100%}
 main,header,footer{max-width:640px;margin-left:auto;margin-right:auto}
+/* on a wide screen the cards go across instead of down: the same cards, the same
+   spacing step, just laid out in the room that is already there */
+@media (min-width:768px){
+  main{max-width:720px}
+  ul{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1100px){
+  main{max-width:1040px}
+  ul{grid-template-columns:repeat(3,1fr)}
+  /* equal heights across a row: a wrapped description must not make a staircase */
+  a.card{height:100%}
+}
 h1{font-size:23px;margin:0 0 4px;color:#fff}
 .tag{margin:0 0 6px;color:#a7adbb;font-size:15px}
 .tag-en{margin:0 0 26px;color:#828b9b;font-size:13px;direction:ltr;text-align:left}
