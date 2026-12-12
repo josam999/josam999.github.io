@@ -47,6 +47,19 @@ footer span{display:block}
 footer .en{text-align:left}
 footer .links{display:block;margin-top:10px}
 footer .links a{color:#a7adbb}
+/* printing put a page break through the middle of the Dev Forge card, so a card
+   stays whole and the list keeps its order on paper */
+@media print{
+  body{background:#fff;color:#111;padding:0}
+  main,header,footer{max-width:none}
+  ul{display:block}
+  li{break-inside:avoid;page-break-inside:avoid;margin-bottom:10px}
+  a.card{break-inside:avoid;page-break-inside:avoid;background:#fff;border:1px solid #999;color:#111}
+  h1{color:#111}
+  a.card .n,a.card.gold .n{color:#111}
+  a.card .d,a.card .d span,.tag,.tag-en,h2,footer,footer .links a{color:#333}
+  a.card.gold{background:#fff;border-color:#999}
+}
 </style>
 </head>
 <body>
@@ -76,5 +89,10 @@ footer .links a{color:#a7adbb}
 <span class="en" dir="ltr">Free browser tools, no account.</span>
 <span class="links"><a href="https://github.com/josam999" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/youssef-sami-a5658a258" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://josam999.github.io/">josam999.github.io</a></span>
 </footer>
+<script>
+if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){
+  window.addEventListener('load',function(){ navigator.serviceWorker.register('./sw.js').catch(function(){}); });
+}
+</script>
 </body>
 </html>
