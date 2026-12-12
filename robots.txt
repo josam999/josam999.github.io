@@ -10,5 +10,6 @@ Sitemap: https://josam999.github.io/cvforge/sitemap.xml
 Sitemap: https://josam999.github.io/FrenForge/sitemap.xml
 Sitemap: https://josam999.github.io/MailForge/sitemap.xml
 Sitemap: https://josam999.github.io/DevForge/sitemap.xml
+Sitemap: https://josam999.github.io/DashForge/sitemap.xml
 Sitemap: https://josam999.github.io/CalcForge/sitemap.xml
 Sitemap: https://josam999.github.io/sitemap.xml
