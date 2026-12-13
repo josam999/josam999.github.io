@@ -60,6 +60,8 @@ main,header,footer{max-width:640px;margin-left:auto;margin-right:auto}
 /* install: a real button when the browser offers the prompt, a quiet line
    telling him where the menu item is when it does not (iOS Safari, desktop
    Firefox). Hidden entirely once the page is already installed. */
+/* the hidden attribute must win over the display rules below it */
+[hidden]{display:none !important}
 .install{margin:0 0 22px}
 .install button{font:inherit;font-size:15px;font-weight:600;color:#fff;background:var(--blue600);border:1px solid var(--blue700);border-radius:10px;padding:10px 16px;cursor:pointer;box-shadow:var(--shadow-sm)}
 .install button:hover{background:var(--blue700)}
