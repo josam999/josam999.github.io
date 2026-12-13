@@ -7,7 +7,7 @@
    origin. It therefore touches only the hub's own files: another app's page or
    asset is left to that app's worker, and activate removes only the caches this
    worker made, so an update here never empties an app's offline copy. */
-const CACHE = 'hub-v3';
+const CACHE = 'hub-v4';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 /* true only for a path the hub itself owns */
