@@ -14,119 +14,178 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="Youssef Samy">
 <meta property="og:title" content="Youssef Samy — Free projects and tools">
-<meta property="og:description" content="Free browser tools with no account: a data analysis course, a photo editor, English and French courses, file conversion, a CV builder, video download. Projects by Youssef Samy.">
+<meta property="og:description" content="Free browser tools with no account. Projects by Youssef Samy.">
 <meta property="og:url" content="https://josam999.github.io/">
 <meta property="og:image" content="og-v3.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="og-v3.png">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/ring.css">
+<script>document.documentElement.className+=' js';</script>
+<link rel="stylesheet" href="assets/hub.css">
 </head>
-<body class="hub">
-<header>
-<h1>Youssef Samy</h1>
-<p class="tag">Software developer. I build whatever ideas catch my interest. Cairo, Egypt.</p>
-<p class="install"><button id="installBtn" type="button" hidden>Install page on home screen</button><span id="installHint" class="hint" hidden>From the browser menu: “Install app” or “Add to Home screen”.</span></p>
+<body>
+<header class="top">
+  <a class="brand" href="#top">Youssef Samy</a>
+  <a class="gh" href="https://github.com/josam999" target="_blank" rel="noopener">GitHub <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+  <span class="prog" aria-hidden="true"><i id="prog"></i></span>
 </header>
-<main>
-<div class="stage" id="stage">
-  <div class="ring" id="ring">
-      <a class="card" href="p/sqlforge/" data-a="0.0" style="--a:0.0" aria-label="SQL Forge: SQL on CSV">
-        <span class="fr"><img class="lg" src="assets/logos/sqlforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">SQL Forge</span><span class="d">SQL on CSV</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/sqlforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">SQL Forge</span><span class="d">SQL on CSV</span></span></span>
+<main id="top">
+  <section class="hero">
+    <span class="aura a1" aria-hidden="true"></span>
+    <span class="aura a2" aria-hidden="true"></span>
+    <div class="hero-in" id="heroIn">
+      <h1 class="reveal">Youssef Samy</h1>
+      <p class="tag reveal" style="--i:1">Software developer. I build whatever ideas catch my interest. Cairo, Egypt.</p>
+      <p class="sub reveal" style="--i:2">Small tools that run in your browser. Free, no account, nothing uploaded.</p>
+      <ul class="stats reveal" style="--i:3">
+        <li><b data-count="16">16</b><span>tools</span></li>
+        <li><b>Free</b><span>always</span></li>
+        <li><b>No</b><span>account</span></li>
+        <li><b>In</b><span>the browser</span></li>
+      </ul>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="chip c1"><img src="assets/logos/sqlforge.svg" alt="" width="30" height="30"></span>
+        <span class="chip c2"><img src="assets/logos/imageforge.svg" alt="" width="30" height="30"></span>
+        <span class="chip c3"><img src="assets/logos/podforge.svg" alt="" width="30" height="30"></span>
+        <span class="chip c4"><img src="assets/logos/dataforge.png" alt="" width="30" height="30"></span>
+      </div>
+      <a class="cue" href="#projects" aria-label="See the projects">
+        <span class="cue-l">Projects</span>
+        <span class="cue-a" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></span>
       </a>
-      <a class="card" href="p/podforge/" data-a="22.5" style="--a:22.5" aria-label="Pod Forge: Podcasts">
-        <span class="fr"><img class="lg" src="assets/logos/podforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Pod Forge</span><span class="d">Podcasts</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/podforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Pod Forge</span><span class="d">Podcasts</span></span></span>
-      </a>
-      <a class="card" href="p/scannerforge/" data-a="45.0" style="--a:45.0" aria-label="Scanner Forge: Scan to PDF">
-        <span class="fr"><img class="lg" src="assets/logos/scannerforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Scanner Forge</span><span class="d">Scan to PDF</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/scannerforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Scanner Forge</span><span class="d">Scan to PDF</span></span></span>
-      </a>
-      <a class="card" href="p/qrforge/" data-a="67.5" style="--a:67.5" aria-label="QR Forge: QR codes">
-        <span class="fr"><img class="lg" src="assets/logos/qrforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">QR Forge</span><span class="d">QR codes</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/qrforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">QR Forge</span><span class="d">QR codes</span></span></span>
-      </a>
-      <a class="card" href="p/dashforge/" data-a="90.0" style="--a:90.0" aria-label="Dash Forge: Excel charts">
-        <span class="fr"><img class="lg" src="assets/logos/dashforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Dash Forge</span><span class="d">Excel charts</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/dashforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Dash Forge</span><span class="d">Excel charts</span></span></span>
-      </a>
-      <a class="card" href="p/calcforge/" data-a="112.5" style="--a:112.5" aria-label="Calc Forge: 5 calculators">
-        <span class="fr"><img class="lg" src="assets/logos/calcforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Calc Forge</span><span class="d">5 calculators</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/calcforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Calc Forge</span><span class="d">5 calculators</span></span></span>
-      </a>
-      <a class="card" href="p/devforge/" data-a="135.0" style="--a:135.0" aria-label="Dev Forge: 10 dev tools">
-        <span class="fr"><img class="lg" src="assets/logos/devforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Dev Forge</span><span class="d">10 dev tools</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/devforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Dev Forge</span><span class="d">10 dev tools</span></span></span>
-      </a>
-      <a class="card" href="p/mailforge/" data-a="157.5" style="--a:157.5" aria-label="Mail Forge: Temp mail">
-        <span class="fr"><img class="lg" src="assets/logos/mailforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Mail Forge</span><span class="d">Temp mail</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/mailforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Mail Forge</span><span class="d">Temp mail</span></span></span>
-      </a>
-      <a class="card" href="p/frenforge/" data-a="180.0" style="--a:180.0" aria-label="Fren Forge: French course">
-        <span class="fr"><img class="lg" src="assets/logos/frenforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Fren Forge</span><span class="d">French course</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/frenforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Fren Forge</span><span class="d">French course</span></span></span>
-      </a>
-      <a class="card" href="p/cvforge/" data-a="202.5" style="--a:202.5" aria-label="CV Forge: CV builder">
-        <span class="fr"><img class="lg" src="assets/logos/cvforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">CV Forge</span><span class="d">CV builder</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/cvforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">CV Forge</span><span class="d">CV builder</span></span></span>
-      </a>
-      <a class="card" href="p/fileforge/" data-a="225.0" style="--a:225.0" aria-label="File Forge: File converter">
-        <span class="fr"><img class="lg" src="assets/logos/fileforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">File Forge</span><span class="d">File converter</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/fileforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">File Forge</span><span class="d">File converter</span></span></span>
-      </a>
-      <a class="card" href="p/engforge/" data-a="247.5" style="--a:247.5" aria-label="Eng Forge: English course">
-        <span class="fr"><img class="lg" src="assets/logos/engforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Eng Forge</span><span class="d">English course</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/engforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Eng Forge</span><span class="d">English course</span></span></span>
-      </a>
-      <a class="card" href="p/downloadforge/" data-a="270.0" style="--a:270.0" aria-label="Download Forge: Video download">
-        <span class="fr"><img class="lg" src="assets/logos/downloadforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Download Forge</span><span class="d">Video download</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/downloadforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Download Forge</span><span class="d">Video download</span></span></span>
-      </a>
-      <a class="card" href="p/imageforge/" data-a="292.5" style="--a:292.5" aria-label="Image Forge: Photo editor">
-        <span class="fr"><img class="lg" src="assets/logos/imageforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Image Forge</span><span class="d">Photo editor</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/imageforge.svg" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Image Forge</span><span class="d">Photo editor</span></span></span>
-      </a>
-      <a class="card" href="p/dataforge/" data-a="315.0" style="--a:315.0" aria-label="Data Forge: Data course">
-        <span class="fr"><img class="lg" src="assets/logos/dataforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Data Forge</span><span class="d">Data course</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/dataforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Data Forge</span><span class="d">Data course</span></span></span>
-      </a>
-      <a class="card" href="p/termforge/" data-a="337.5" style="--a:337.5" aria-label="Term Forge: Terminal tools">
-        <span class="fr"><img class="lg" src="assets/logos/termforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Term Forge</span><span class="d">Terminal tools</span></span></span>
-        <span class="bf" aria-hidden="true"><img class="lg" src="assets/logos/termforge.png" alt="" width="46" height="46" decoding="async"><span class="tx"><span class="n">Term Forge</span><span class="d">Terminal tools</span></span></span>
-      </a>
-  </div>
-</div>
-<script type="application/json" id="ring-items">[{"n": "SQL Forge", "d": "SQL on CSV", "l": "assets/logos/sqlforge.svg", "h": "p/sqlforge/"}, {"n": "Pod Forge", "d": "Podcasts", "l": "assets/logos/podforge.svg", "h": "p/podforge/"}, {"n": "Scanner Forge", "d": "Scan to PDF", "l": "assets/logos/scannerforge.png", "h": "p/scannerforge/"}, {"n": "QR Forge", "d": "QR codes", "l": "assets/logos/qrforge.svg", "h": "p/qrforge/"}, {"n": "Dash Forge", "d": "Excel charts", "l": "assets/logos/dashforge.png", "h": "p/dashforge/"}, {"n": "Calc Forge", "d": "5 calculators", "l": "assets/logos/calcforge.png", "h": "p/calcforge/"}, {"n": "Dev Forge", "d": "10 dev tools", "l": "assets/logos/devforge.png", "h": "p/devforge/"}, {"n": "Mail Forge", "d": "Temp mail", "l": "assets/logos/mailforge.png", "h": "p/mailforge/"}, {"n": "Fren Forge", "d": "French course", "l": "assets/logos/frenforge.svg", "h": "p/frenforge/"}, {"n": "CV Forge", "d": "CV builder", "l": "assets/logos/cvforge.svg", "h": "p/cvforge/"}, {"n": "File Forge", "d": "File converter", "l": "assets/logos/fileforge.svg", "h": "p/fileforge/"}, {"n": "Eng Forge", "d": "English course", "l": "assets/logos/engforge.svg", "h": "p/engforge/"}, {"n": "Download Forge", "d": "Video download", "l": "assets/logos/downloadforge.png", "h": "p/downloadforge/"}, {"n": "Image Forge", "d": "Photo editor", "l": "assets/logos/imageforge.svg", "h": "p/imageforge/"}, {"n": "Data Forge", "d": "Data course", "l": "assets/logos/dataforge.png", "h": "p/dataforge/"}, {"n": "Term Forge", "d": "Terminal tools", "l": "assets/logos/termforge.png", "h": "p/termforge/"}]</script>
-<p class="hint"><b>Drag</b> to spin · <b>Tap</b> any card to open it</p>
+    </div>
+  </section>
+  <section class="marquee reveal" aria-hidden="true">
+    <div class="track"><span>SQL Forge</span><span>Pod Forge</span><span>Scanner Forge</span><span>QR Forge</span><span>Dash Forge</span><span>Image Forge</span><span>Calc Forge</span><span>Dev Forge</span><span>Data Forge</span><span>Download Forge</span><span>File Forge</span><span>Mail Forge</span><span>Fren Forge</span><span>CV Forge</span><span>Eng Forge</span><span>Term Forge</span><span>SQL Forge</span><span>Pod Forge</span><span>Scanner Forge</span><span>QR Forge</span><span>Dash Forge</span><span>Image Forge</span><span>Calc Forge</span><span>Dev Forge</span><span>Data Forge</span><span>Download Forge</span><span>File Forge</span><span>Mail Forge</span><span>Fren Forge</span><span>CV Forge</span><span>Eng Forge</span><span>Term Forge</span></div>
+  </section>
+  <section class="projects" id="projects">
+    <h2 class="reveal">Projects</h2>
+    <div class="grid">
+      <div class="cell reveal wide" style="--i:0">
+        <a class="card wide" href="p/sqlforge/" style="--ac:#08203f;--acs:#e6e9ec;--acr:#a1aab6">
+          <span class="tile"><img src="assets/logos/sqlforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">SQL Forge</span><span class="d">Drop a CSV or Excel file, write real SQL, and see the result and its chart.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal wide" style="--i:1">
+        <a class="card wide" href="p/podforge/" style="--ac:#5b95f7;--acs:#eff4fe;--acr:#c1d7fc">
+          <span class="tile"><img src="assets/logos/podforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Pod Forge</span><span class="d">One search across podcasts and open radio, one player, offline downloads.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal wide" style="--i:2">
+        <a class="card wide" href="p/scannerforge/" style="--ac:#0b1220;--acs:#e7e7e9;--acr:#a2a5aa">
+          <span class="tile"><img src="assets/logos/scannerforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Scanner Forge</span><span class="d">Your phone camera becomes a document scanner, with searchable PDFs.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:3">
+        <a class="card" href="p/qrforge/" style="--ac:#1b5cff;--acs:#e8efff;--acr:#a8c1ff">
+          <span class="tile"><img src="assets/logos/qrforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">QR Forge</span><span class="d">QR codes</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:0">
+        <a class="card" href="p/dashforge/" style="--ac:#1f4e9c;--acs:#e9edf5;--acr:#aabcd9">
+          <span class="tile"><img src="assets/logos/dashforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Dash Forge</span><span class="d">Excel charts</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal wide" style="--i:1">
+        <a class="card wide" href="p/imageforge/" style="--ac:#ff0033;--acs:#ffe6eb;--acr:#ff9eb1">
+          <span class="tile"><img src="assets/logos/imageforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Image Forge</span><span class="d">A full photo editor: crop, colour, filters, text and drawing, all in the page.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:2">
+        <a class="card" href="p/calcforge/" style="--ac:#b42318;--acs:#f8e9e8;--acr:#e2aba7">
+          <span class="tile"><img src="assets/logos/calcforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Calc Forge</span><span class="d">5 calculators</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:3">
+        <a class="card" href="p/devforge/" style="--ac:#1f4e9c;--acs:#e9edf5;--acr:#aabcd9">
+          <span class="tile"><img src="assets/logos/devforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Dev Forge</span><span class="d">10 dev tools</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal wide" style="--i:0">
+        <a class="card wide" href="p/dataforge/" style="--ac:#1457c0;--acs:#e8eef9;--acr:#a6bfe7">
+          <span class="tile"><img src="assets/logos/dataforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Data Forge</span><span class="d">A data analysis course: Excel, SQL, statistics, algorithms and Power BI.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal wide" style="--i:1">
+        <a class="card wide" href="p/downloadforge/" style="--ac:#ff5500;--acs:#ffeee6;--acr:#ffbe9e">
+          <span class="tile"><img src="assets/logos/downloadforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Download Forge</span><span class="d">Paste a link and get the video in any quality, or the audio on its own as MP3.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal wide" style="--i:2">
+        <a class="card wide" href="p/fileforge/" style="--ac:#1457c0;--acs:#e8eef9;--acr:#a6bfe7">
+          <span class="tile"><img src="assets/logos/fileforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">File Forge</span><span class="d">Convert PDF, Word, Excel and images in the page, with Arabic and English OCR.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:3">
+        <a class="card" href="p/mailforge/" style="--ac:#0ea5e9;--acs:#e7f6fd;--acr:#a3ddf7">
+          <span class="tile"><img src="assets/logos/mailforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Mail Forge</span><span class="d">Temp mail</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:0">
+        <a class="card" href="p/frenforge/" style="--ac:#3b82f6;--acs:#ebf2fe;--acr:#b5d0fc">
+          <span class="tile"><img src="assets/logos/frenforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Fren Forge</span><span class="d">French course</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal wide" style="--i:1">
+        <a class="card wide" href="p/cvforge/" style="--ac:#a78bfa;--acs:#f6f3fe;--acr:#ded3fd">
+          <span class="tile"><img src="assets/logos/cvforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">CV Forge</span><span class="d">A CV builder that works with ATS: 24 templates and a score out of 100.</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:2">
+        <a class="card" href="p/engforge/" style="--ac:#ffc45c;--acs:#fff9ef;--acr:#ffe9c1">
+          <span class="tile"><img src="assets/logos/engforge.svg" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Eng Forge</span><span class="d">English course</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+      <div class="cell reveal" style="--i:3">
+        <a class="card" href="p/termforge/" style="--ac:#4183c4;--acs:#ecf3f9;--acr:#b7d0e9">
+          <span class="tile"><img src="assets/logos/termforge.png" alt="" width="34" height="34" loading="lazy" decoding="async"></span>
+          <span class="tx"><span class="n">Term Forge</span><span class="d">Terminal tools</span></span>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
 </main>
 <footer>
-<span class="en" dir="ltr">Free browser tools, no account.</span>
-<span class="links"><a href="https://github.com/josam999" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/youssef-sami-a5658a258" target="_blank" rel="noopener">LinkedIn</a> · <a href="">josam999.github.io</a></span>
+  <span class="f-l">Free browser tools, no account.</span>
+  <span class="links"><a href="https://github.com/josam999" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/youssef-sami-a5658a258" target="_blank" rel="noopener">LinkedIn</a> · <a href="">josam999.github.io</a></span>
 </footer>
-<script src="assets/ring.js"></script>
+<script src="assets/hub.js"></script>
 <script>
 if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){
   window.addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').catch(function(){}); });
 }
-(function(){
-  var btn=document.getElementById('installBtn'), hint=document.getElementById('installHint'), deferred=null;
-  if(!btn) return;
-  var installed=window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone===true;
-  if(installed) return;
-  window.addEventListener('beforeinstallprompt',function(e){
-    e.preventDefault(); deferred=e; hint.hidden=true; btn.hidden=false;
-  });
-  btn.addEventListener('click',function(){
-    if(!deferred) return;
-    var p=deferred; deferred=null; btn.hidden=true;
-    p.prompt();
-    if(p.userChoice && p.userChoice.then) p.userChoice.then(function(r){ if(r && r.outcome!=='accepted') hint.hidden=false; });
-  });
-  window.addEventListener('appinstalled',function(){ btn.hidden=true; hint.hidden=true; deferred=null; });
-})();
 </script>
 </body>
 </html>

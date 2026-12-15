@@ -1,9 +1,9 @@
 /* The hub's own files only. The worker is registered at the root, so its scope
    reaches every app on the origin; it must therefore never touch another app's
    page or asset, and activate removes only the caches this worker made. */
-const CACHE = 'hub-v10';
+const CACHE = 'hub-v11';
 const ASSETS = [
-  './', './index.html', './assets/site.css', './assets/ring.css', './assets/ring.js',
+  './', './index.html', './assets/hub.css', './assets/hub.js',
   './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'
 ];
 
