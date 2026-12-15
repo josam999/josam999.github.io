@@ -1,8 +1,9 @@
 {
-  "name": "يوسف سامي — مشاريع وأدوات",
+  "name": "Youssef Samy — Projects",
   "short_name": "Youssef Samy",
-  "lang": "ar",
-  "dir": "rtl",
+  "description": "Free browser tools, no account.",
+  "lang": "en",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

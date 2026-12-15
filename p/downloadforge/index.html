@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Forge — Video download | Youssef Samy</title>
+<meta name="description" content="Paste a video link and get the file in any quality, or the audio on its own as MP3.">
+<meta name="theme-color" content="#f4f7fc">
+<link rel="canonical" href="https://josam999.github.io/p/downloadforge/">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../icon-192.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231457c0'/%3E%3Ctext x='32' y='45' font-family='system-ui,sans-serif' font-size='34' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EY%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Youssef Samy">
+<meta property="og:title" content="Download Forge — Video download | Youssef Samy">
+<meta property="og:description" content="Paste a video link and get the file in any quality, or the audio on its own as MP3.">
+<meta property="og:url" content="https://josam999.github.io/p/downloadforge/">
+<meta property="og:image" content="../../og-v3.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="../../og-v3.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<main>
+<a class="back" href="../../"><span aria-hidden="true">←</span> All projects</a>
+<article class="panel">
+<h1>Download Forge</h1>
+<p class="lead">Paste a video link and get the file in any quality, or the audio on its own as MP3.</p>
+<ul class="badges"><li>Free</li><li>No account</li></ul>
+<ul class="inside"><li>YouTube, TikTok, Instagram, Facebook, X, Twitch and SoundCloud</li><li>Every option shows its real size</li><li>Files are deleted after an hour</li></ul>
+<a class="open" href="https://josam999.github.io/DownloadForge/" target="_blank" rel="noopener">Open Download Forge <span aria-hidden="true">↗</span></a>
+<a class="src" href="https://github.com/josam999/DownloadForge" target="_blank" rel="noopener">Code on GitHub</a>
+</article>
+<p class="note">Needs a connection and a server behind it, not a page on its own.</p>
+</main>
+<footer>
+<span class="en" dir="ltr">Free browser tools, no account.</span>
+<span class="links"><a href="https://github.com/josam999" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/youssef-sami-a5658a258" target="_blank" rel="noopener">LinkedIn</a> · <a href="../../">josam999.github.io</a></span>
+</footer>
+<script>
+if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){
+  window.addEventListener('load',function(){ navigator.serviceWorker.register('../../sw.js').catch(function(){}); });
+}
+(function(){
+  var btn=document.getElementById('installBtn'), hint=document.getElementById('installHint'), deferred=null;
+  if(!btn) return;
+  var installed=window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone===true;
+  if(installed) return;
+  window.addEventListener('beforeinstallprompt',function(e){
+    e.preventDefault(); deferred=e; hint.hidden=true; btn.hidden=false;
+  });
+  btn.addEventListener('click',function(){
+    if(!deferred) return;
+    var p=deferred; deferred=null; btn.hidden=true;
+    p.prompt();
+    if(p.userChoice && p.userChoice.then) p.userChoice.then(function(r){ if(r && r.outcome!=='accepted') hint.hidden=false; });
+  });
+  window.addEventListener('appinstalled',function(){ btn.hidden=true; hint.hidden=true; deferred=null; });
+})();
+</script>
+</body>
+</html>
