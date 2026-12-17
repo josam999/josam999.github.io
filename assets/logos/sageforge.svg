@@ -6,8 +6,10 @@
     </linearGradient>
   </defs>
   <rect width="128" height="128" rx="28" fill="url(#bg)"/>
-  <circle cx="64" cy="64" r="38" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4.5"/>
-  <circle cx="64" cy="64" r="25" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="4.5"/>
-  <circle cx="64" cy="64" r="12.5" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
-  <circle cx="64" cy="64" r="5" fill="#FFFFFF"/>
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="4"/>
+  <g fill="#FFFFFF">
+    <rect x="40.5" y="51" width="11" height="26" rx="5.5"/>
+    <rect x="58.5" y="41" width="11" height="46" rx="5.5"/>
+    <rect x="76.5" y="48" width="11" height="32" rx="5.5"/>
+  </g>
 </svg>
